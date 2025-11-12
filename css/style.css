@@ -1,0 +1,52 @@
+#nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    background-color: cornflowerblue;
+}
+
+#nav li{
+    margin: 5px;
+    padding: 10px 15px;
+}
+#nav li:hover{
+    background-color: lightskyblue;
+}
+#nav a{
+    text-decoration: none;
+}
+/*modelo de caja*/
+.padre{
+    background-color: navy;
+    padding: 20px;
+}
+.hijo{
+    background-color: cornflowerblue;
+    padding: 100px;
+    border: 10px solid brown;
+    margin: 30px;
+}
+/*componente*/
+#contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: chartreuse;
+    gap: 1rem;
+}
+.card{
+    width: 200px;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px black;
+}
+.card img{
+    width: 100%;
+    border-radius: 8px;
+}
+.card p{
+    color: cadetblue;
+    background-color: black;
+}
