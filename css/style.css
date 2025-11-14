@@ -50,3 +50,35 @@
     color: cadetblue;
     background-color: black;
 }
+
+/*carrito*/
+#carritoLista{
+    list-style: none;
+    padding: 10px;
+    margin: 10px;
+    border: 5px solid rgb(0, 0, 8);
+    background-color: rgb(153, 134, 251);
+}
+
+
+
+/*concurrencia*/
+pre{ 
+    text-align: left;
+    background-color: black;
+    padding: 1rem;
+    border-radius: 10px;
+    width: 80%;
+    color: aquamarine;
+}
+
+/*trycatch*/
+#bodyTry{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#mensaje{
+    font-weight: bold;
+    color: blue;
+}
